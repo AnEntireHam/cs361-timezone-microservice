@@ -14,13 +14,13 @@ if __name__ == "__main__":
     response = socket.recv().decode()
     print(f"Received response: {response}")
 
-    message = "fine weather we're having today"
+    message = "12:00pm"
     print(f"Sending message: {message}")
     socket.send(message.encode())
     response = socket.recv().decode()
     print(f"Received response: {response}")
 
-    message = "et cetera"
+    message = "23:59"
     print(f"Sending message: {message}")
     socket.send(message.encode())
     response = socket.recv().decode()
